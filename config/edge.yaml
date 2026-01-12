@@ -1,0 +1,26 @@
+stream_uri: "E:/AI Accident Detection & Alert System/sample.mp4"
+sample_rate: 1
+pre_event_seconds: 2.0
+post_event_seconds: 2.0
+model:
+  detector_path: "weights/yolov8n.pt"
+  tracker_model: null
+  flow_model: null
+  temporal_model: null
+  confidence_threshold: 0.35
+  iou_threshold: 0.45
+fusion:
+  imu_topic: "imu"
+  gps_topic: "gps"
+  speed_topic: "speed"
+  accel_threshold_g: 2.5
+  roll_threshold_deg: 35.0
+  stop_duration_s: 1.2
+alert:
+  webhook_url: "https://example.com/alerts"
+  sms_api_key: null
+  email_smtp: null
+  recipients:
+    - "+10001112222"
+    - "ops@example.com"
+  min_severity: "minor"
